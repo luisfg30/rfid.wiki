@@ -17,8 +17,8 @@ In order to get this library working on my custom hardware I had to make the fol
 5. Delete the SysTick_Init() and delay_ms(50) code in order to get it running within FreeRTOS.
 Instead I added a dirty loop. Delay to be moved to higher level in the firmware in combination with PCD_Reset() and PCD_WaitForPowerDownBitCleared().
 
-	for (i = 2; i > 0; i--) {
-		for (j = 2000000; j > 0; j--) {
-		}
-	}
+	`for (i = 2; i > 0; i--) {`
+		`for (j = 2000000; j > 0; j--) {`
+		`}`
+	`}`
 
