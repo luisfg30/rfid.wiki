@@ -4,7 +4,7 @@ In order to get this library working on my custom hardware I had to make the fol
 
 1. Setup the ChipSelect port/pin according my hardware.
 
-2. Remove every Init - Enable - Disable code in functions PCD_WriteRegister, PCD_WriteNRegister, PCD_ReadNRegister and PCD_ReadRegister because it conflicted with other SPI chip addressing in my software.
+2. Remove every SSP Init - Enable - Disable code in functions PCD_WriteRegister, PCD_WriteNRegister, PCD_ReadNRegister and PCD_ReadRegister because it conflicted with other SPI chip addressing in my software.
 
 3. Put a Board_LED_Toggle inside PCD_CommunicateWithPICC() function to actively show scanning.
 
